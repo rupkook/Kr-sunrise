@@ -1,0 +1,969 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KR Sunrise - Japan & Bangladesh Connected</title>
+    <link rel="stylesheet" href="../assets/css/tailwind.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="body-wrap">
+        <!-- Header -->
+        <header id="main-header"
+            class="sticky top-0 z-[100] px-[120px] py-[32px] flex items-center justify-between transition-all duration-300">
+            <div class="logo">
+                <img src="../assets/images/logo.png" alt="KR Sunrise">
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-btn" class="lg:hidden text-gray-600 text-2xl focus:outline-none">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden lg:flex items-center space-x-10 text-[15px] text-gray-600">
+                <a href="#" class="hover:text-[#1584B7] transition">Home</a>
+                <a href="#" class="hover:text-[#1584B7] transition">About Us</a>
+                <div class="relative group cursor-pointer flex items-center gap-1.5 hover:text-[#1584B7] transition">
+                    <span>Business</span>
+                    <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                </div>
+            </nav>
+
+            <div class="hidden lg:flex items-center space-x-5">
+                <!-- Language Toggle -->
+                <div class="flex items-center bg-white/50 backdrop-blur-md border border-gray-300/50 rounded-full p-1">
+                    <button
+                        class="px-3 py-1.5 text-xs font-semibold text-gray-600 hover:text-[#1A1A1A] transition">日本語</button>
+                    <button class="px-3 py-1.5 text-xs font-semibold bg-[#1584B7] text-white rounded-full ">EN</button>
+                </div>
+                <!-- Contact Us Button -->
+                <a href="pages/contact-us.html"
+                    class="bg-[#1584B7] hover:bg-[#0B425B] text-white text-sm font-semibold px-6 py-2.5 rounded-full transition flex items-center gap-2">
+                    Contact Us <i class="fa-solid fa-arrow-right-long"></i>
+                </a>
+            </div>
+        </header>
+
+        <main>
+            <!-- Main Banner -->
+            <section class="mt-2 px-[24px] mb-[110px]">
+                <div
+                    class="group relative w-full h-[854px] rounded-[24px] overflow-hidden shadow-[0_4px_24px_rgba(0,0,0,0.15)] flex flex-col justify-between">
+                    <!-- Background Image -->
+                    <img src="../assets/images/contact-banner.png" alt="Product Catalog"
+                        class="absolute inset-0 w-full h-full object-cover z-0 transition-transform duration-[6000ms] ease-in-out group-hover:scale-[1.05]">
+
+                    <!-- Dark Gradient Overlay for Readability -->
+                    <div
+                        class="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/30 z-10 pointer-events-none">
+                    </div>
+
+                    <!-- Top Content Area -->
+                    <div
+                        class="relative z-20 flex-1 flex flex-col justify-center px-8 md:px-12 lg:px-[100px] pt-[80px]">
+
+                        <!-- Pill Badge -->
+                        <div
+                            class="inline-block w-fit px-4 py-1.5 rounded-[100px] border border-white/40 bg-white/5 backdrop-blur-md mb-6">
+                            <span class="text-white/90 text-[12px] font-semibold tracking-wide uppercase">Product
+                                Catalog</span>
+                        </div>
+
+                        <!-- Heading -->
+                        <h1
+                            class="text-[36px] md:text-[56px] lg:text-[76px] font-black leading-[1.05] text-white tracking-tight uppercase max-w-[900px]">
+                            <span class="block">Bangladesh's Finest,</span>
+                            <span class="block">Delivered to Japan.</span>
+                        </h1>
+
+                        <!-- Subtitle -->
+                        <p
+                            class="text-white/80 text-[15px] md:text-[17px] mt-6 max-w-[550px] font-medium leading-relaxed">
+                            Sourcing premium jute, textiles, and handcrafted goods with a commitment to sustainable
+                            growth and ethical manufacturing.
+                        </p>
+
+                        <!-- Action Buttons -->
+                        <div class="flex items-center gap-6 mt-8">
+                            <a href="#"
+                                class="bg-[#1A8DCA] hover:bg-[#0B425B] text-white text-[14px] font-semibold px-7 py-3 rounded-[100px] transition shadow-lg flex items-center justify-center gap-2">
+                                Request Quote <i class="fa-solid fa-arrow-right-long text-xs"></i>
+                            </a>
+                            <a href="#"
+                                class="text-[#1A8DCA] hover:text-[#1584B7] text-[14px] font-semibold transition flex items-center justify-center gap-2">
+                                View Divisions <i class="fa-solid fa-arrow-right-long text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Info Bar (Glassmorphism) -->
+                    <div
+                        class="relative z-20 w-full border-t border-white/20 bg-white/10 backdrop-blur-md px-8 md:px-12 lg:px-[100px] py-6">
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                            <!-- Item 1 -->
+                            <div class="flex items-center gap-4">
+                                <i class="fa-solid fa-industry text-[#1A8DCA] text-[24px]"></i>
+                                <div class="flex flex-col">
+                                    <span class="text-white text-[20px] font-black leading-none mb-1">45+</span>
+                                    <span
+                                        class="text-white/60 text-[11px] font-bold tracking-widest uppercase">Factories</span>
+                                </div>
+                            </div>
+
+                            <!-- Item 2 -->
+                            <div class="flex items-center gap-4">
+                                <i class="fa-solid fa-earth-americas text-[#1A8DCA] text-[24px]"></i>
+                                <div class="flex flex-col">
+                                    <span class="text-white text-[20px] font-black leading-none mb-1">2000+</span>
+                                    <span
+                                        class="text-white/60 text-[11px] font-bold tracking-widest uppercase">Products</span>
+                                </div>
+                            </div>
+
+                            <!-- Item 3 -->
+                            <div class="flex items-center gap-4">
+                                <i class="fa-solid fa-leaf text-[#1A8DCA] text-[24px]"></i>
+                                <div class="flex flex-col">
+                                    <span class="text-white text-[20px] font-black leading-none mb-1">100%</span>
+                                    <span
+                                        class="text-white/60 text-[11px] font-bold tracking-widest uppercase">Sustainable</span>
+                                </div>
+                            </div>
+
+                            <!-- Item 4 -->
+                            <div class="flex items-center gap-4">
+                                <div class="relative flex items-center justify-center w-[24px] h-[24px]">
+                                    <i class="fa-solid fa-certificate text-[#1A8DCA] text-[24px]"></i>
+                                    <i class="fa-solid fa-check text-white text-[10px] absolute z-10"></i>
+                                </div>
+                                <div class="flex flex-col">
+                                    <span class="text-white text-[20px] font-black leading-none mb-1">JIS</span>
+                                    <span
+                                        class="text-white/60 text-[11px] font-bold tracking-widest uppercase">Standards</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ==================== ACTIVE CATALOG ==================== -->
+            <section id="active-catalog" class="px-[24px] lg:px-[120px] pb-[100px]">
+                <div class="catalog-layout flex flex-col lg:flex-row gap-8 lg:gap-[40px]">
+
+                    <!-- ===== Sidebar (Filters) ===== -->
+                    <aside class="catalog-sidebar w-full lg:w-[260px] flex-shrink-0">
+                        <!-- Filters Header -->
+                        <div class="flex items-center gap-3 mb-8">
+                            <i class="fa-solid fa-bars-staggered text-[#23A0E5] text-[20px]"></i>
+                            <h2 class="text-[22px] font-black text-[#1A1A1A]">Filters</h2>
+                        </div>
+
+                        <!-- Categories -->
+                        <div class="flex flex-col space-y-1.5 mb-10">
+                            <a href="#"
+                                class="cat-link active flex items-center gap-4 px-5 py-3.5 rounded-[12px] bg-[#E1EEF5] text-[#23A0E5] font-bold transition-all">
+                                <i class="fa-solid fa-layer-group w-5 text-center text-[18px]"></i>
+                                <span class="text-[15px]">All Categories</span>
+                            </a>
+                            <a href="#"
+                                class="cat-link flex items-center gap-4 px-5 py-3.5 rounded-[12px] text-gray-500 hover:bg-[#E1EEF5]/50 hover:text-[#23A0E5] font-semibold transition-all">
+                                <i class="fa-solid fa-shirt w-5 text-center text-[18px]"></i>
+                                <span class="text-[15px]">Apparel</span>
+                            </a>
+                            <a href="#"
+                                class="cat-link flex items-center gap-4 px-5 py-3.5 rounded-[12px] text-gray-500 hover:bg-[#E1EEF5]/50 hover:text-[#23A0E5] font-semibold transition-all">
+                                <i class="fa-solid fa-cube w-5 text-center text-[18px]"></i>
+                                <span class="text-[15px]">Raw Materials</span>
+                            </a>
+                            <a href="#"
+                                class="cat-link flex items-center gap-4 px-5 py-3.5 rounded-[12px] text-gray-500 hover:bg-[#E1EEF5]/50 hover:text-[#23A0E5] font-semibold transition-all">
+                                <i class="fa-solid fa-industry w-5 text-center text-[18px]"></i>
+                                <span class="text-[15px]">Manufacturing</span>
+                            </a>
+                            <a href="#"
+                                class="cat-link flex items-center gap-4 px-5 py-3.5 rounded-[12px] text-gray-500 hover:bg-[#E1EEF5]/50 hover:text-[#23A0E5] font-semibold transition-all">
+                                <i class="fa-solid fa-certificate w-5 text-center text-[18px]"></i>
+                                <span class="text-[15px]">New Arrivals</span>
+                            </a>
+                        </div>
+
+                        <!-- Quality Grade -->
+                        <div class="mb-10">
+                            <h3 class="text-[14px] font-black uppercase text-[#1A1A1A] mb-5 tracking-widest">QUALITY
+                                GRADE</h3>
+                            <div class="flex flex-col space-y-4">
+                                <label class="flex items-center gap-3 cursor-pointer group">
+                                    <div class="relative flex items-center justify-center w-[18px] h-[18px]">
+                                        <input type="checkbox"
+                                            class="peer quality-checkbox appearance-none w-[18px] h-[18px] border-[1.5px] border-gray-300 rounded-[4px] bg-white checked:bg-[#23A0E5] checked:border-[#23A0E5] transition-all cursor-pointer">
+                                        <i
+                                            class="fa-solid fa-check absolute text-white text-[10px] pointer-events-none opacity-0 peer-checked:opacity-100 transition-opacity"></i>
+                                    </div>
+                                    <span
+                                        class="quality-label text-[15px] text-gray-500 group-hover:text-gray-700 transition-colors">Premium
+                                        Organic</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer group">
+                                    <div class="relative flex items-center justify-center w-[18px] h-[18px]">
+                                        <input type="checkbox" checked
+                                            class="peer quality-checkbox appearance-none w-[18px] h-[18px] border-[1.5px] border-gray-300 rounded-[4px] bg-white checked:bg-[#23A0E5] checked:border-[#23A0E5] transition-all cursor-pointer">
+                                        <i
+                                            class="fa-solid fa-check absolute text-white text-[10px] pointer-events-none opacity-0 peer-checked:opacity-100 transition-opacity"></i>
+                                    </div>
+                                    <span
+                                        class="quality-label font-bold text-gray-700 text-[15px] transition-colors">Industrial
+                                        Standard</span>
+                                </label>
+                                <label class="flex items-center gap-3 cursor-pointer group">
+                                    <div class="relative flex items-center justify-center w-[18px] h-[18px]">
+                                        <input type="checkbox"
+                                            class="peer quality-checkbox appearance-none w-[18px] h-[18px] border-[1.5px] border-gray-300 rounded-[4px] bg-white checked:bg-[#23A0E5] checked:border-[#23A0E5] transition-all cursor-pointer">
+                                        <i
+                                            class="fa-solid fa-check absolute text-white text-[10px] pointer-events-none opacity-0 peer-checked:opacity-100 transition-opacity"></i>
+                                    </div>
+                                    <span
+                                        class="quality-label text-[15px] text-gray-500 group-hover:text-gray-700 transition-colors">Artisanal
+                                        Hand-woven</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Reset Button -->
+                        <button id="reset-filters-btn"
+                            class="w-full py-3 rounded-full border border-[#7BB5D3] text-[#23A0E5] font-bold text-[14px] hover:bg-[#23A0E5] hover:text-white hover:border-[#23A0E5] transition-all">
+                            Reset Filters
+                        </button>
+                    </aside>
+
+                    <!-- ===== Main Content ===== -->
+                    <div class="catalog-main flex-1">
+                        <!-- Header Row -->
+                        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+                            <div>
+                                <h2 class="text-[38px] font-black text-[#1A1A1A] leading-none tracking-tight">Active
+                                    Catalog</h2>
+                                <p class="text-gray-500 text-[15px] mt-2 font-medium">Showing 6 of 1,240 items</p>
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <button
+                                    class="view-toggle-btn active w-[38px] h-[38px] flex items-center justify-center rounded-lg border border-[#7BB5D3] bg-[#E1EEF5] text-[#23A0E5] transition-all"
+                                    data-view="grid">
+                                    <i class="fa-solid fa-border-all text-[16px]"></i>
+                                </button>
+                                <button
+                                    class="view-toggle-btn w-[38px] h-[38px] flex items-center justify-center rounded-lg border border-gray-200 bg-white text-gray-400 hover:text-[#23A0E5] hover:border-[#7BB5D3] hover:bg-[#E1EEF5] transition-all"
+                                    data-view="list">
+                                    <i class="fa-solid fa-list text-[16px]"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Product Grid -->
+                        <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+                            <!-- Card 1 -->
+                            <div
+                                class="product-card bg-white rounded-[16px] overflow-hidden shadow-[0_4px_16px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] transition-all duration-300 flex flex-col group border border-transparent hover:border-gray-100">
+                                <div class="relative h-[220px] w-full overflow-hidden">
+                                    <img src="../assets/images/cata-card1.png" alt="Premium Cotton T-Shirt"
+                                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                                    <span
+                                        class="absolute top-4 right-4 bg-[#23A0E5] text-white text-[12px] font-bold px-3 py-1 rounded-full shadow-sm">Bestseller</span>
+                                </div>
+                                <div class="p-6 flex flex-col flex-1">
+                                    <h3 class="text-[18px] font-black text-[#1A1A1A] mb-1 leading-snug">Premium Cotton
+                                        T- Shirt</h3>
+                                    <div class="text-[#23A0E5] font-black text-[18px] mb-3">&#165;1,200<span
+                                            class="text-[12px] text-gray-500 font-bold ml-1">/unit</span></div>
+                                    <p class="text-gray-500 text-[14px] leading-relaxed mb-6 font-medium">Sustainable
+                                        220GSM organic cotton, pre-shrunk and dyed</p>
+                                    <button
+                                        class="add-to-cart-btn mt-auto w-full py-3 rounded-full bg-[#E6F3FA] text-[#23A0E5] font-bold text-[14px] flex items-center justify-center gap-2 hover:bg-[#23A0E5] hover:text-white transition-all">
+                                        <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Card 2 -->
+                            <div
+                                class="product-card bg-white rounded-[16px] overflow-hidden shadow-[0_4px_16px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] transition-all duration-300 flex flex-col group border border-transparent hover:border-gray-100">
+                                <div class="relative h-[220px] w-full overflow-hidden">
+                                    <img src="../assets/images/cata-card2.png" alt="Organic Muslin"
+                                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                                </div>
+                                <div class="p-6 flex flex-col flex-1">
+                                    <h3 class="text-[18px] font-black text-[#1A1A1A] mb-1 leading-snug">Organic Muslin
+                                    </h3>
+                                    <div class="text-[#23A0E5] font-black text-[18px] mb-3">&#165;850<span
+                                            class="text-[12px] text-gray-500 font-bold ml-1">/unit</span></div>
+                                    <p class="text-gray-500 text-[14px] leading-relaxed mb-6 font-medium">Authentic
+                                        hand-loome muslin from historical...</p>
+                                    <button
+                                        class="add-to-cart-btn mt-auto w-full py-3 rounded-full bg-[#E6F3FA] text-[#23A0E5] font-bold text-[14px] flex items-center justify-center gap-2 hover:bg-[#23A0E5] hover:text-white transition-all">
+                                        <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Card 3 -->
+                            <div
+                                class="product-card bg-white rounded-[16px] overflow-hidden shadow-[0_4px_16px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] transition-all duration-300 flex flex-col group border border-transparent hover:border-gray-100">
+                                <div class="relative h-[220px] w-full overflow-hidden">
+                                    <img src="../assets/images/cata-card3.png" alt="Industrial Jute Mesh"
+                                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                                </div>
+                                <div class="p-6 flex flex-col flex-1">
+                                    <h3 class="text-[18px] font-black text-[#1A1A1A] mb-1 leading-snug">Industrial Jute
+                                        Mesh</h3>
+                                    <div class="text-[#23A0E5] font-black text-[18px] mb-3">&#165;420<span
+                                            class="text-[12px] text-gray-500 font-bold ml-1">/unit</span></div>
+                                    <p class="text-gray-500 text-[14px] leading-relaxed mb-6 font-medium">Sustainable
+                                        220GSM organic cotton, pre-shrunk and dyed</p>
+                                    <button
+                                        class="add-to-cart-btn mt-auto w-full py-3 rounded-full bg-[#E6F3FA] text-[#23A0E5] font-bold text-[14px] flex items-center justify-center gap-2 hover:bg-[#23A0E5] hover:text-white transition-all">
+                                        <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Card 4 -->
+                            <div
+                                class="product-card bg-white rounded-[16px] overflow-hidden shadow-[0_4px_16px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] transition-all duration-300 flex flex-col group border border-transparent hover:border-gray-100">
+                                <div class="relative h-[220px] w-full overflow-hidden">
+                                    <img src="../assets/images/cata-card4.png" alt="Vegetable TannedLeather"
+                                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                                </div>
+                                <div class="p-6 flex flex-col flex-1">
+                                    <h3 class="text-[18px] font-black text-[#1A1A1A] mb-1 leading-snug">Vegetable
+                                        TannedLeather</h3>
+                                    <div class="text-[#23A0E5] font-black text-[18px] mb-3">&#165;1,200<span
+                                            class="text-[12px] text-gray-500 font-bold ml-1">/unit</span></div>
+                                    <p class="text-gray-500 text-[14px] leading-relaxed mb-6 font-medium">Sustainable
+                                        220GSM organic cotton, pre-shrunk and dyed</p>
+                                    <button
+                                        class="add-to-cart-btn mt-auto w-full py-3 rounded-full bg-[#E6F3FA] text-[#23A0E5] font-bold text-[14px] flex items-center justify-center gap-2 hover:bg-[#23A0E5] hover:text-white transition-all">
+                                        <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Card 5 -->
+                            <div
+                                class="product-card bg-white rounded-[16px] overflow-hidden shadow-[0_4px_16px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] transition-all duration-300 flex flex-col group border border-transparent hover:border-gray-100">
+                                <div class="relative h-[220px] w-full overflow-hidden">
+                                    <img src="../assets/images/cata-card5.png" alt="Premium Cotton T-Shirt"
+                                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                                </div>
+                                <div class="p-6 flex flex-col flex-1">
+                                    <h3 class="text-[18px] font-black text-[#1A1A1A] mb-1 leading-snug">Premium Cotton
+                                        T- Shirt</h3>
+                                    <div class="text-[#23A0E5] font-black text-[18px] mb-3">&#165;1,200<span
+                                            class="text-[12px] text-gray-500 font-bold ml-1">/unit</span></div>
+                                    <p class="text-gray-500 text-[14px] leading-relaxed mb-6 font-medium">Sustainable
+                                        220GSM organic cotton, pre-shrunk and dyed</p>
+                                    <button
+                                        class="add-to-cart-btn mt-auto w-full py-3 rounded-full bg-[#E6F3FA] text-[#23A0E5] font-bold text-[14px] flex items-center justify-center gap-2 hover:bg-[#23A0E5] hover:text-white transition-all">
+                                        <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Card 6 -->
+                            <div
+                                class="product-card bg-white rounded-[16px] overflow-hidden shadow-[0_4px_16px_rgba(0,0,0,0.04)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.08)] transition-all duration-300 flex flex-col group border border-transparent hover:border-gray-100">
+                                <div class="relative h-[220px] w-full overflow-hidden">
+                                    <img src="../assets/images/cata-card6.png" alt="Eco-Toweling Set"
+                                        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                                </div>
+                                <div class="p-6 flex flex-col flex-1">
+                                    <h3 class="text-[18px] font-black text-[#1A1A1A] mb-1 leading-snug">Eco- Toweling
+                                        Set</h3>
+                                    <div class="text-[#23A0E5] font-black text-[18px] mb-3">&#165;1,200<span
+                                            class="text-[12px] text-gray-500 font-bold ml-1">/unit</span></div>
+                                    <p class="text-gray-500 text-[14px] leading-relaxed mb-6 font-medium">Extra soft
+                                        bamboo-blend terry toweling with superior...</p>
+                                    <button
+                                        class="add-to-cart-btn mt-auto w-full py-3 rounded-full bg-[#E6F3FA] text-[#23A0E5] font-bold text-[14px] flex items-center justify-center gap-2 hover:bg-[#23A0E5] hover:text-white transition-all">
+                                        <i class="fa-solid fa-cart-shopping"></i> Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Pagination -->
+                        <div class="catalog-pagination mt-14 flex items-center justify-center gap-2">
+                            <a href="#"
+                                class="page-link w-[38px] h-[38px] flex items-center justify-center rounded-full bg-white text-gray-500 hover:text-[#23A0E5] font-bold text-[14px] transition-colors shadow-[0_2px_8px_rgba(0,0,0,0.04)]">1</a>
+                            <a href="#"
+                                class="page-link active w-[38px] h-[38px] flex items-center justify-center rounded-full bg-[#0B425B] text-white font-bold text-[14px] transition-colors shadow-[0_4px_12px_rgba(11,66,91,0.2)]">2</a>
+                            <a href="#"
+                                class="page-link w-[38px] h-[38px] flex items-center justify-center rounded-full bg-white text-gray-500 hover:text-[#23A0E5] font-bold text-[14px] transition-colors shadow-[0_2px_8px_rgba(0,0,0,0.04)]">3</a>
+                            <span class="text-gray-400 font-black px-2 tracking-widest">...</span>
+                            <a href="#"
+                                class="page-link w-[38px] h-[38px] flex items-center justify-center rounded-full bg-white text-gray-500 hover:text-[#23A0E5] font-bold text-[14px] transition-colors shadow-[0_2px_8px_rgba(0,0,0,0.04)]">52</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- ==================== END ACTIVE CATALOG ==================== -->
+
+            <!-- ==================== CURATED PORTFOLIOS ==================== -->
+            <section id="curated-portfolios" class="py-[80px] lg:py-[100px] px-[24px] lg:px-[120px] bg-[#DDE3E8]">
+                <!-- Section Header -->
+                <div class="text-center mb-14">
+                    <h2 class="text-[36px] md:text-[46px] font-black text-[#1A1A1A] tracking-tight leading-tight">
+                        Curated Portfolios</h2>
+                    <p
+                        class="text-gray-500 text-[15px] md:text-[16px] mt-4 max-w-[520px] mx-auto leading-relaxed font-medium">
+                        Explore our specialized collections tailored for specific industrial needs and market trends.
+                    </p>
+                </div>
+
+                <!-- Portfolio Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-7">
+                    <!-- Portfolio Card 1 -->
+                    <a href="#"
+                        class="portfolio-card group relative block h-[300px] md:h-[320px] rounded-[16px] overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.08)]">
+                        <img src="../assets/images/portfolio-1.png" alt="Factory Direct"
+                            class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent z-10 pointer-events-none">
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 z-20 p-6 lg:p-7">
+                            <h3 class="text-[22px] font-black text-white leading-snug mb-1">Factory Direct</h3>
+                            <p class="text-white/75 text-[13px] leading-relaxed font-medium max-w-[280px]">Eliminating
+                                middlemen for maximum transparency and competitive pricing.</p>
+                        </div>
+                    </a>
+
+                    <!-- Portfolio Card 2 -->
+                    <a href="#"
+                        class="portfolio-card group relative block h-[300px] md:h-[320px] rounded-[16px] overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.08)]">
+                        <img src="../assets/images/portfolio-2.png" alt="Eco & Sustainable"
+                            class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent z-10 pointer-events-none">
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 z-20 p-6 lg:p-7">
+                            <h3 class="text-[22px] font-black text-white leading-snug mb-1">Eco & Sustainable</h3>
+                            <p class="text-white/75 text-[13px] leading-relaxed font-medium max-w-[280px]">Sourcing
+                                certified organic fibers and implementing low impact processing.</p>
+                        </div>
+                    </a>
+
+                    <!-- Portfolio Card 3 -->
+                    <a href="#"
+                        class="portfolio-card group relative block h-[300px] md:h-[320px] rounded-[16px] overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.08)]">
+                        <img src="../assets/images/portfolio-3.png" alt="Handcrafted Artisanal"
+                            class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent z-10 pointer-events-none">
+                        </div>
+                        <div class="absolute bottom-0 left-0 right-0 z-20 p-6 lg:p-7">
+                            <h3 class="text-[22px] font-black text-white leading-snug mb-1">Handcrafted Artisanal</h3>
+                            <p class="text-white/75 text-[13px] leading-relaxed font-medium max-w-[280px]">Preserving
+                                heritage through luxury handcrafted textiles and accessories.</p>
+                        </div>
+                    </a>
+                </div>
+            </section>
+            <!-- ==================== END CURATED PORTFOLIOS ==================== -->
+
+            <!-- ==================== PROCUREMENT JOURNEY ==================== -->
+            <section id="procurement-journey" class="py-[80px] lg:py-[100px] px-[24px] lg:px-[120px]">
+                <div class="max-w-[1200px] mx-auto">
+                    <!-- Title -->
+                    <h2
+                        class="text-[36px] md:text-[46px] font-black text-[#1A1A1A] tracking-tight leading-tight text-center mb-[60px]">
+                        Your Procurement Journey</h2>
+
+                    <div class="flex flex-col lg:flex-row gap-[50px] lg:gap-[80px] items-center overflow-hidden">
+                        <!-- Left Content (Steps) -->
+                        <div class="w-full lg:w-1/2 flex flex-col gap-8">
+
+                            <!-- Step 1 -->
+                            <div
+                                class="journey-step flex gap-5 items-start opacity-0 translate-y-8 transition-all duration-700 ease-out">
+                                <div
+                                    class="w-[36px] h-[36px] rounded-full bg-[#0B425B] text-white flex items-center justify-center font-bold text-[16px] flex-shrink-0 mt-1 shadow-sm">
+                                    1</div>
+                                <div>
+                                    <h3 class="text-[20px] font-black text-[#1A1A1A] mb-2">Select & Inquiry</h3>
+                                    <p class="text-gray-500 text-[14px] leading-relaxed font-medium max-w-[450px]">
+                                        Browse our catalog and add items to your quote list. Our team will review your
+                                        requirements and provide initial pricing within 24 hours.</p>
+                                </div>
+                            </div>
+
+                            <!-- Step 2 -->
+                            <div
+                                class="journey-step flex gap-5 items-start opacity-0 translate-y-8 transition-all duration-700 ease-out">
+                                <div
+                                    class="w-[36px] h-[36px] rounded-full bg-[#0B425B] text-white flex items-center justify-center font-bold text-[16px] flex-shrink-0 mt-1 shadow-sm">
+                                    2</div>
+                                <div>
+                                    <h3 class="text-[20px] font-black text-[#1A1A1A] mb-2">Sampling & Review</h3>
+                                    <p class="text-gray-500 text-[14px] leading-relaxed font-medium max-w-[450px]">Once
+                                        quotes are approved, we ship physical samples to your Japan office for quality
+                                        inspection and final approval before bulk production.</p>
+                                </div>
+                            </div>
+
+                            <!-- Step 3 -->
+                            <div
+                                class="journey-step flex gap-5 items-start opacity-0 translate-y-8 transition-all duration-700 ease-out">
+                                <div
+                                    class="w-[36px] h-[36px] rounded-full bg-[#0B425B] text-white flex items-center justify-center font-bold text-[16px] flex-shrink-0 mt-1 shadow-sm">
+                                    3</div>
+                                <div>
+                                    <h3 class="text-[20px] font-black text-[#1A1A1A] mb-2">Logistics & Delivery</h3>
+                                    <p class="text-gray-500 text-[14px] leading-relaxed font-medium max-w-[450px]">KR
+                                        SUNRISE INTERNATIONAL manages the entire export-import cycle, from customs
+                                        clearance in Bangladesh to door-to-door delivery within Japan.</p>
+                                </div>
+                            </div>
+
+                            <!-- Button -->
+                            <div
+                                class="journey-btn mt-4 opacity-0 translate-y-8 transition-all duration-700 ease-out delay-300">
+                                <a href="#"
+                                    class="inline-flex items-center justify-center gap-2 bg-[#23A0E5] hover:bg-[#1A8DCA] text-white text-[14px] font-bold px-8 py-3.5 rounded-full transition-all duration-300 shadow-[0_4px_14px_rgba(35,160,229,0.3)] hover:shadow-[0_6px_20px_rgba(35,160,229,0.4)] hover:-translate-y-0.5 w-fit">
+                                    Learn More About Logistics <i class="fa-solid fa-arrow-right text-[13px]"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Right Image -->
+                        <div class="w-full lg:w-1/2">
+                            <div
+                                class="journey-img rounded-[24px] overflow-hidden shadow-[0_12px_40px_rgba(0,0,0,0.12)] group relative opacity-0 translate-x-12 transition-all duration-1000 ease-out">
+                                <img src="../assets/images/journey.jpg" alt="Procurement Journey Logistics"
+                                    class="w-full h-auto object-cover transition-transform duration-700 group-hover:scale-105">
+                                <div
+                                    class="absolute inset-0 rounded-[24px] ring-1 ring-inset ring-black/5 pointer-events-none">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- ==================== END PROCUREMENT JOURNEY ==================== -->
+
+            <!-- ==================== GALLERY SECTION ==================== -->
+            <section id="gallery-section" class="pt-[60px] pb-[80px] lg:pb-[100px] overflow-hidden bg-[#E5EAEE]">
+                <div class="px-[24px] lg:px-[120px] mb-12 flex flex-col sm:flex-row justify-between items-start sm:items-end gap-6 max-w-[1440px] mx-auto">
+                    <div>
+                        <!-- Eyebrow -->
+                        <div class="flex items-center gap-4 mb-4">
+                            <span class="w-8 h-[2px] bg-[#23A0E5]"></span>
+                            <span class="text-[#23A0E5] text-[13px] font-bold tracking-[0.2em] uppercase">GALLERY</span>
+                        </div>
+                        
+                        <!-- Heading -->
+                        <h2 class="text-[36px] md:text-[50px] font-black text-[#1A1A1A] tracking-tight leading-tight">
+                            Our <span class="text-[#0B425B]">Gallery</span> Photo
+                        </h2>
+                    </div>
+                    
+                    <!-- Button -->
+                    <a href="#" class="inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full bg-[#0B425B] hover:bg-[#1A8DCA] text-white text-[14px] font-bold transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 whitespace-nowrap">
+                        View Gallery <i class="fa-solid fa-arrow-right-long text-[13px]"></i>
+                    </a>
+                </div>
+
+                <!-- Slider Container -->
+                <div class="relative w-full h-[300px] md:h-[450px]">
+                    <!-- Top Concave Mask -->
+                    <svg class="absolute top-0 left-0 w-full h-[30px] md:h-[60px] text-[#E5EAEE] fill-current z-20 pointer-events-none" viewBox="0 0 1440 60" preserveAspectRatio="none">
+                        <path d="M0,0 L1440,0 Q720,120 0,0 Z"></path>
+                    </svg>
+
+                    <!-- Slide Track -->
+                    <div class="gallery-slider h-full items-center bg-[#E5EAEE] w-max pb-2 md:pb-0">
+                        <!-- Set 1 (1 to 10) -->
+                        <!-- Image 1 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery1.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+                        <!-- Image 2 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery2.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+                        <!-- Image 3 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery3.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+                        <!-- Image 4 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery4.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+                        <!-- Image 5 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery5.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+                        <!-- Image 6 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery6.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+                        <!-- Image 7 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery7.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+                        <!-- Image 8 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery8.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+                        <!-- Image 9 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery9.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+                        <!-- Image 10 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery10.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+
+                        <!-- Set 2 (1 to 10 for infinite loop) -->
+                        <!-- Image 1 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery1.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+                        <!-- Image 2 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery2.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+                        <!-- Image 3 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery3.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+                        <!-- Image 4 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery4.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+                        <!-- Image 5 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery5.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+                        <!-- Image 6 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery6.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+                        <!-- Image 7 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery7.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+                        <!-- Image 8 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery8.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+                        <!-- Image 9 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery9.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+                        <!-- Image 10 -->
+                        <div class="shrink-0 w-[100vw] md:w-[33.333333vw] h-full px-2 md:px-3 overflow-hidden">
+                            <img src="../assets/images/gallery10.png" class="w-full h-full object-cover rounded-[16px] hover:scale-105 transition-transform duration-700 bg-white shadow-sm" alt="Gallery">
+                        </div>
+                    </div>
+
+                    <!-- Bottom Concave Mask -->
+                    <svg class="absolute bottom-0 left-0 w-full h-[30px] md:h-[60px] text-[#E5EAEE] fill-current z-20 pointer-events-none" viewBox="0 0 1440 60" preserveAspectRatio="none">
+                        <path d="M0,60 L1440,60 Q720,-60 0,60 Z"></path>
+                    </svg>
+                </div>
+            </section>
+            <!-- ==================== END GALLERY SECTION ==================== -->
+
+            <!-- ==================== CTA SECTION ==================== -->
+            <section class="px-[24px] lg:px-[120px] pb-[80px] lg:pb-[110px]">
+                <div
+                    class="relative w-full rounded-[24px] bg-[#1A8DCA] overflow-hidden flex flex-col items-center justify-center py-[70px] md:py-[90px] px-6 text-center shadow-[0_12px_40px_rgba(26,141,202,0.25)]">
+
+                    <!-- Background Pattern -->
+                    <div class="absolute inset-0 z-0 opacity-15 pointer-events-none mix-blend-overlay cta-pattern-bg">
+                    </div>
+
+                    <div class="relative z-10 flex flex-col items-center">
+                        <!-- Eyebrow -->
+                        <div class="flex items-center gap-4 mb-4">
+                            <span class="w-10 h-[1.5px] bg-white/70"></span>
+                            <span
+                                class="text-white/90 text-[12px] md:text-[13px] font-bold tracking-[0.2em] uppercase">CONTACT
+                                US</span>
+                        </div>
+
+                        <!-- Heading -->
+                        <h2 class="text-[38px] md:text-[54px] font-black text-white tracking-tight leading-[1.1] mb-5">
+                            Letts Start Your Journey</h2>
+
+                        <!-- Subtitle -->
+                        <p
+                            class="text-white/90 text-[15px] md:text-[16px] mb-10 font-medium max-w-[600px] leading-relaxed">
+                            Please feel free to reach out in Japanese or English. We respond within 24 hours.
+                        </p>
+
+                        <!-- Button -->
+                        <a href="contact-us.html"
+                            class="inline-flex items-center justify-center gap-3 px-8 py-3.5 rounded-full border border-white/30 bg-white/10 hover:bg-white/20 text-white text-[15px] font-bold backdrop-blur-md transition-all duration-300 group shadow-[0_4px_16px_rgba(0,0,0,0.05)] hover:shadow-[0_6px_20px_rgba(0,0,0,0.1)] hover:-translate-y-0.5">
+                            Contact Us <i
+                                class="fa-solid fa-arrow-right-long text-[14px] group-hover:translate-x-1.5 transition-transform duration-300"></i>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <!-- ==================== END CTA SECTION ==================== -->
+
+        </main>
+
+
+        <!-- ===================== FOOTER ===================== -->
+        <footer id="site-footer" class="px-[24px]">
+            <div class="footer-section text-white bg-[#0E1B2C] rounded-[16px] px-[96px] pt-[80px] pb-[46px]">
+
+                <!-- Newsletter Bar -->
+                <div class=" flex flex-col md:flex-row items-center justify-between pb-10 border-b border-white/10
+                gap-6">
+                    <h3 class="text-[32px] font-black uppercase text-white tracking-wide">
+                        SUBSCRIBE OUR NEWSLETTER
+                    </h3>
+                    <div class="flex items-end gap-4">
+                        <input type="email" placeholder="Enater Your Email"
+                            class="bg-transparent text-[13px] text-white/80 placeholder-white/80 outline-none w-[200px] lg:w-[260px] border-b border-white/20 pb-2" />
+                        <button
+                            class="bg-transparent border border-white/30 hover:bg-white/10 text-white/90 text-[13px] font-medium px-6 py-2 rounded-full flex items-center gap-2 transition-all">
+                            Sent
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.5"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Main Footer Body -->
+                <div class="flex flex-col lg:flex-row items-center lg:items-start justify-between py-[48px] gap-12">
+
+                    <!-- Left: Logo -->
+                    <div class=" footer-logo flex-shrink-0">
+                        <img src="../assets/images/logo-2.png" alt="KR Sunrise International"
+                            class="w-[262px] h-[180px]">
+                    </div>
+
+                    <!-- Right: Business Links -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-16 gap-y-6 w-full lg:w-auto">
+                        <!-- Column 1 -->
+                        <div class="flex flex-col gap-5 w-[260px]">
+                            <a href="#"
+                                class="flex items-center justify-between w-full group text-[24px] font-black text-[#6b7c8a] hover:text-white transition-colors">
+                                <span>Main Portal</span>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17 7L6 18" stroke="white" stroke-opacity="0.5" stroke-width="1.5"
+                                        stroke-linecap="round" />
+                                    <path
+                                        d="M11 6.13151C11 6.13151 16.6335 5.65662 17.4885 6.51153C18.3434 7.36645 17.8684 13 17.8684 13"
+                                        stroke="white" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+
+                            </a>
+                            <a href="#"
+                                class="flex items-center justify-between w-full group text-[24px] font-black text-[#6b7c8a] hover:text-white transition-colors">
+                                <span>Import / Export</span>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17 7L6 18" stroke="white" stroke-opacity="0.5" stroke-width="1.5"
+                                        stroke-linecap="round" />
+                                    <path
+                                        d="M11 6.13151C11 6.13151 16.6335 5.65662 17.4885 6.51153C18.3434 7.36645 17.8684 13 17.8684 13"
+                                        stroke="white" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+
+                            </a>
+                            <a href="#"
+                                class="flex items-center justify-between w-full group text-[24px] font-black text-[#6b7c8a] hover:text-white transition-colors">
+                                <span>HR / Education</span>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17 7L6 18" stroke="white" stroke-opacity="0.5" stroke-width="1.5"
+                                        stroke-linecap="round" />
+                                    <path
+                                        d="M11 6.13151C11 6.13151 16.6335 5.65662 17.4885 6.51153C18.3434 7.36645 17.8684 13 17.8684 13"
+                                        stroke="white" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+
+                            </a>
+                        </div>
+
+                        <!-- Column 2 -->
+                        <div class="flex flex-col gap-5 w-[260px]">
+                            <a href="#"
+                                class="flex items-center justify-between w-full group text-[24px] font-black text-[#6b7c8a] hover:text-white transition-colors">
+                                <span>Apparel OEM/ODM</span>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17 7L6 18" stroke="white" stroke-opacity="0.5" stroke-width="1.5"
+                                        stroke-linecap="round" />
+                                    <path
+                                        d="M11 6.13151C11 6.13151 16.6335 5.65662 17.4885 6.51153C18.3434 7.36645 17.8684 13 17.8684 13"
+                                        stroke="white" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+
+                            </a>
+                            <a href="#"
+                                class="flex items-center justify-between w-full group text-[24px] font-black text-[#6b7c8a] hover:text-white transition-colors">
+                                <span>Product Catalog</span>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17 7L6 18" stroke="white" stroke-opacity="0.5" stroke-width="1.5"
+                                        stroke-linecap="round" />
+                                    <path
+                                        d="M11 6.13151C11 6.13151 16.6335 5.65662 17.4885 6.51153C18.3434 7.36645 17.8684 13 17.8684 13"
+                                        stroke="white" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Middle: Sub Nav & Socials -->
+                <div
+                    class="flex flex-col sm:flex-row items-center justify-between pb-[48px] border-b border-white/10 gap-6">
+                    <div class="flex items-center gap-8">
+                        <a href="#" class="text-[16px] text-white font-medium transition-colors">Home</a>
+                        <a href="#" class="text-[16px] text-white font-medium transition-colors">About Us</a>
+                        <a href="#" class="text-[16px] text-white font-medium transition-colors">Products</a>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <a href="#"
+                            class="w-[48px] h-[48px] rounded-full border border-white/20 bg-white/5 flex items-center justify-center hover:bg-[#1584B7] hover:border-[#1584B7] transition-all group">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M5.55869 10.2083C4.47617 10.2083 4.25024 10.4146 4.25024 11.4028V13.1944C4.25024 14.1826 4.47617 14.3889 5.55869 14.3889L8.17557 14.3889L8.17557 21.5556C8.17557 22.5438 8.40149 22.75 9.48401 22.75L12.1009 22.75C13.1834 22.75 13.4093 22.5438 13.4093 21.5556L13.4093 14.3889L16.3477 14.3889C17.1687 14.3889 17.3803 14.2432 17.6058 13.5226L18.1666 11.7309C18.5529 10.4965 18.3148 10.2083 16.9085 10.2083L13.4093 10.2083V7.22222C13.4093 6.56255 13.9951 6.02778 14.7178 6.02778L18.4418 6.02778C19.5243 6.02778 19.7502 5.82154 19.7502 4.83333V2.44444C19.7502 1.45624 19.5243 1.25 18.4418 1.25L14.7178 1.25C11.1046 1.25 8.17557 3.92386 8.17557 7.22222V10.2083L5.55869 10.2083Z"
+                                    fill="white" />
+                            </svg>
+
+                        </a>
+                        <a href="#"
+                            class="w-[48px] h-[48px] rounded-full border border-white/20 bg-white/5 flex items-center justify-center hover:bg-[#1584B7] hover:border-[#1584B7] transition-all group">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12.0576 22.25C14.2479 22.25 15.9683 22.2499 17.3115 22.0693C18.6882 21.8842 19.7805 21.4969 20.6387 20.6387C21.4969 19.7805 21.8842 18.6882 22.0693 17.3115C22.2499 15.9683 22.25 14.2479 22.25 12.0576V11.9424C22.25 9.75214 22.2499 8.03173 22.0693 6.68848C21.8842 5.31182 21.4969 4.21953 20.6387 3.36133C19.7805 2.50313 18.6882 2.11575 17.3115 1.93066C15.9683 1.75012 14.2479 1.74999 12.0576 1.75H11.9424C9.75214 1.74999 8.03173 1.75012 6.68848 1.93066C5.31182 2.11575 4.21953 2.50313 3.36133 3.36133C2.50313 4.21953 2.11575 5.31182 1.93066 6.68848C1.75012 8.03174 1.74999 9.75212 1.75 11.9424V12.0576C1.74999 14.2479 1.75012 15.9683 1.93066 17.3115C2.11575 18.6882 2.50313 19.7805 3.36133 20.6387C4.21953 21.4969 5.31182 21.8842 6.68848 22.0693C8.03174 22.2499 9.75212 22.25 11.9424 22.25H12.0576ZM7.00098 8.25C6.31062 8.25 5.75098 7.69036 5.75098 7C5.75098 6.30964 6.31062 5.75 7.00098 5.75H7.00977C7.70003 5.7501 8.25977 6.30971 8.25977 7C8.25977 7.69029 7.70003 8.2499 7.00977 8.25H7.00098ZM17.002 18C16.4498 17.9999 16.002 17.5522 16.002 17L16.002 13C16.002 11.8955 15.1064 11.0001 14.002 11C12.8975 11.0001 12.002 11.8955 12.002 13L12.002 17C12.002 17.5522 11.5541 17.9999 11.002 18C10.4498 17.9999 10.002 17.5522 10.002 17L10.002 10C10.002 9.44778 10.4498 9.0001 11.002 9C11.4072 9.00008 11.7561 9.24134 11.9131 9.58789C12.5209 9.21507 13.2366 9.00004 14.002 9C16.211 9.0001 18.002 10.7909 18.002 13V17C18.002 17.5522 17.5541 17.9999 17.002 18ZM7.00195 18C6.44976 17.9999 6.00195 17.5522 6.00195 17L6.00195 10.5C6.00195 9.94778 6.44976 9.5001 7.00195 9.5C7.55415 9.5001 8.00195 9.94778 8.00195 10.5L8.00195 17C8.00195 17.5522 7.55415 17.9999 7.00195 18Z"
+                                    fill="white" />
+                            </svg>
+
+                        </a>
+                        <a href="#"
+                            class="w-[48px] h-[48px] rounded-full border border-white/20 bg-white/5 flex items-center justify-center hover:bg-[#1584B7] hover:border-[#1584B7] transition-all group">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12.0577 1.75C14.248 1.74999 15.9684 1.75012 17.3116 1.93066C18.6883 2.11575 19.7806 2.50313 20.6388 3.36133C21.497 4.21953 21.8844 5.31182 22.0695 6.68848C22.25 8.03174 22.2501 9.75212 22.2501 11.9424V12.0576C22.2501 14.2479 22.25 15.9683 22.0695 17.3115C21.8844 18.6882 21.497 19.7805 20.6388 20.6387C19.7806 21.4969 18.6883 21.8842 17.3116 22.0693C15.9684 22.2499 14.248 22.25 12.0577 22.25H11.9425C9.75225 22.25 8.03186 22.2499 6.6886 22.0693C5.31194 21.8842 4.21965 21.4969 3.36145 20.6387C2.50325 19.7805 2.11587 18.6882 1.93079 17.3115C1.75024 15.9683 1.75011 14.2479 1.75012 12.0576V11.9424C1.75011 9.75212 1.75024 8.03174 1.93079 6.68848C2.11587 5.31182 2.50325 4.21953 3.36145 3.36133C4.21965 2.50313 5.31194 2.11575 6.6886 1.93066C8.03186 1.75012 9.75225 1.74999 11.9425 1.75H12.0577ZM7.00012 6.25C6.71855 6.25 6.46041 6.40755 6.33215 6.6582C6.20393 6.90897 6.22682 7.21113 6.39172 7.43945L10.212 12.7275L6.46985 16.4697C6.17696 16.7626 6.17696 17.2374 6.46985 17.5303C6.76274 17.8232 7.2375 17.8232 7.5304 17.5303L11.1017 13.96L13.6144 17.4395C13.7554 17.6345 13.982 17.75 14.2228 17.75H17.0001C17.2817 17.75 17.5398 17.5924 17.6681 17.3418C17.7963 17.091 17.7734 16.7889 17.6085 16.5605L13.7882 11.2725L17.5304 7.53027C17.8233 7.23738 17.8233 6.76262 17.5304 6.46973C17.2375 6.17683 16.7627 6.17683 16.4698 6.46973L12.8986 10.04L10.3859 6.56055C10.2449 6.36546 10.0182 6.25 9.77747 6.25H7.00012Z"
+                                    fill="white" />
+                            </svg>
+
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Copyright -->
+                <div class="pt-8 text-center">
+                    <p class="text-[16px] text-white font-medium">
+                        © 2026 KRC Japan Co., Ltd. All rights reserved.
+                    </p>
+                </div>
+
+            </div>
+        </footer>
+        <!-- =================== END FOOTER =================== -->
+    </div>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu-overlay"
+        class="fixed inset-0 bg-[#282B36]/80 z-[101] hidden opacity-0 transition-opacity duration-300"></div>
+
+    <!-- Mobile Menu Sidebar -->
+    <div id="mobile-menu"
+        class="fixed top-0 right-0 h-full w-[320px] bg-white z-[102] translate-x-full transition-transform duration-300 flex flex-col shadow-[-4px_0_24px_rgba(0,0,0,0.15)]">
+        <!-- Top: Menu Header -->
+        <div class="px-6 py-6 flex items-center justify-between border-b border-gray-100">
+            <span class="text-[22px] font-black text-[#1F2937]">Menu</span>
+            <button id="close-mobile-menu"
+                class="text-gray-600 text-2xl focus:outline-none hover:text-[#1584B7] transition-colors">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Middle: Content -->
+        <div class="flex-1 overflow-y-auto px-6 py-8 flex flex-col gap-6">
+            <!-- Search -->
+            <div class="relative w-full">
+                <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-[#9CA3AF]"></i>
+                <input type="text" placeholder="Search..."
+                    class="w-full bg-[#F4F6F8] text-[15px] text-gray-700 rounded-md py-3.5 pl-12 pr-4 focus:outline-none placeholder-[#9CA3AF] font-medium">
+            </div>
+
+            <!-- Location -->
+            <div class="relative w-full">
+                <i class="fa-solid fa-location-dot absolute left-4 top-1/2 -translate-y-1/2 text-[#9CA3AF]"></i>
+                <select
+                    class="w-full bg-[#F4F6F8] text-[15px] text-[#9CA3AF] rounded-md py-3.5 pl-12 pr-10 focus:outline-none appearance-none cursor-pointer font-medium">
+                    <option value="">Select Location</option>
+                    <option value="dhaka">Dhaka, Bangladesh</option>
+                    <option value="tokyo">Tokyo, Japan</option>
+                </select>
+                <i
+                    class="fa-solid fa-chevron-down absolute right-4 top-1/2 -translate-y-1/2 text-[#9CA3AF] text-sm pointer-events-none"></i>
+            </div>
+
+            <!-- Links list -->
+            <div class="flex flex-col mt-4">
+                <h4 class="text-[13px] font-bold text-[#9CA3AF] tracking-widest uppercase mb-4">MENU</h4>
+                <a href="#"
+                    class="text-[16px] text-[#4B5563] font-medium py-3.5 hover:text-[#1584B7] transition">Home</a>
+                <a href="#" class="text-[16px] text-[#4B5563] font-medium py-3.5 hover:text-[#1584B7] transition">About
+                    Us</a>
+                <a href="#"
+                    class="flex items-center justify-between text-[16px] text-[#4B5563] font-medium py-3.5 hover:text-[#1584B7] transition">
+                    <span>Business</span>
+                    <i class="fa-solid fa-chevron-down text-[12px]"></i>
+                </a>
+                <a href="pages/contact-us.html"
+                    class="text-[16px] text-[#4B5563] font-medium py-3.5 hover:text-[#1584B7] transition">Contact Us</a>
+            </div>
+
+            <!-- Language -->
+            <div
+                class="mt-2 flex items-center justify-center bg-gray-50 border border-gray-200 rounded-full p-1.5 w-fit">
+                <button
+                    class="px-5 py-2 text-sm font-semibold text-gray-600 hover:text-[#1A1A1A] transition rounded-full">日本語</button>
+                <button
+                    class="px-5 py-2 text-sm font-semibold bg-[#1584B7] text-white rounded-full shadow-sm">EN</button>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="px-6 py-6 border-t border-gray-100 text-center">
+            <p class="text-[13px] text-[#9CA3AF] font-medium leading-tight">
+                © 2026 KR Sunrise.<br>All rights reserved.
+            </p>
+        </div>
+    </div>
+
+    <!-- jQuery -->
+    <script src="../assets/js/jquery-3.7.1.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>

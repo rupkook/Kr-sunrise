@@ -1,0 +1,478 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+@import "tailwindcss";
+
+:root {
+    --color-primary: #1584B7;
+    --color-secondary: #000000;
+    --color-background: #E5EAEE;
+    --color-business-bg: #F0F3F5;
+    --color-btn-primary: #1584B7;
+    --color-btn-secondary: #0B425B;
+}
+
+* {
+    box-sizing: border-box;
+    font-family: "Mulish", sans-serif;
+}
+
+ul,
+li,
+a {
+    list-style: none;
+    text-decoration: none;
+}
+
+.body-wrap {
+    background-color: var(--color-background);
+}
+
+.container-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+/* Ticker Slider Animation */
+.ticker-wrapper {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    padding: 10px 0;
+}
+
+.ticker-content {
+    display: flex;
+    width: max-content;
+    animation: ticker 30s linear infinite;
+}
+
+.ticker-content:hover {
+    animation-play-state: paused;
+}
+
+@keyframes ticker {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+/* ==========================================
+   Our Business Section
+   ========================================== */
+
+#our-business {
+    background-color: var(--color-business-bg);
+}
+
+/* Base card */
+.business-card {
+    position: relative;
+    z-index: 1;
+    transition: flex 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+        height 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+        box-shadow 0.4s ease;
+}
+
+/* survice-vector.png background on every card */
+.business-card::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background-image: url('../images/survice-vector.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 12px;
+    opacity: 0.5;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+}
+
+.business-card:hover::before {
+    opacity: 0.7;
+}
+
+/* Card children above the background */
+.business-card>* {
+    position: relative;
+    z-index: 1;
+}
+
+/* Active card gets a subtle lift shadow */
+.business-card.active {
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.06);
+}
+
+/* Float animation on active card SVG icon */
+.business-card.active svg {
+    animation: floatIcon 4s ease-in-out infinite alternate;
+}
+
+@keyframes floatIcon {
+    0% {
+        transform: translateY(0) scale(1);
+    }
+
+    100% {
+        transform: translateY(-8px) scale(1.05);
+    }
+}
+
+/* ---- Desktop: Horizontal Accordion ---- */
+@media (min-width: 1024px) {
+    .business-accordion .business-card {
+        flex: 1;
+        height: 100%;
+        min-height: 480px;
+        overflow: hidden;
+        transition: flex 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .business-accordion .business-card.active {
+        flex: 3.5;
+    }
+}
+
+/* ---- Mobile/Tablet: Vertical Accordion ---- */
+@media (max-width: 1023px) {
+    .business-accordion {
+        display: flex;
+        flex-direction: column;
+        height: auto !important;
+    }
+
+    .business-accordion .business-card {
+        width: 100%;
+        height: 90px;
+        overflow: hidden;
+        transition: height 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .business-accordion .business-card.active {
+        height: 440px;
+    }
+}
+
+/* ---- Content Transitions ---- */
+
+/* Custom CSS opacity/visibility handled via Tailwind classes (group-[.active]) */
+
+/* Vertical Text Helper */
+.vertical-text {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+}
+
+/* ========== FOOTER STYLES ========== */
+
+/* Input focus glow */
+.footer-email-form:focus-within {
+    border-bottom-color: #1584B7;
+    transition: border-color 0.3s ease;
+}
+
+/* Newsletter subscribe button arrow animation applied via group in Tailwind */
+
+/* Social icon subtle pulse on hover */
+.footer-social-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(21, 132, 183, 0.3);
+}
+
+/* Footer nav link arrow nudge */
+.footer-nav-link svg {
+    transition: transform 0.25s ease, opacity 0.25s ease;
+    flex-shrink: 0;
+}
+
+/* Footer body reveal animation (triggered by JS) */
+.footer-nav-link {
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.footer-nav-link.footer-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.footer-social-btn {
+    opacity: 0;
+    transform: translateY(10px);
+    transition: opacity 0.4s ease, transform 0.4s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.footer-social-btn.footer-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==========================================
+   Contact Us Banner Vanilla CSS
+   ========================================== */
+.contact-banner-wrapper img {
+    transition: transform 6s ease;
+}
+
+.contact-banner-wrapper:hover img {
+    transform: scale(1.05);
+}
+
+/* ==========================================
+   Active Catalog Section
+   ========================================== */
+
+/* --- Sidebar --- */
+.catalog-sidebar .cat-link {
+    transition: all 0.25s ease;
+}
+
+.catalog-sidebar .cat-link.active {
+    background-color: #E1EEF5;
+    color: #23A0E5;
+    font-weight: 700;
+}
+
+.catalog-sidebar .cat-link:not(.active):hover {
+    background-color: rgba(225, 238, 245, 0.5);
+    color: #23A0E5;
+}
+
+/* --- Product Cards --- */
+.product-card {
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1),
+                box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+}
+
+/* Add-to-cart button ripple effect */
+.add-to-cart-btn {
+    position: relative;
+    overflow: hidden;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+.add-to-cart-btn::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.5s ease, height 0.5s ease;
+}
+
+.add-to-cart-btn:active::after {
+    width: 300px;
+    height: 300px;
+}
+
+.add-to-cart-btn:active {
+    transform: scale(0.96);
+}
+
+/* Bestseller badge pulse */
+.product-card .absolute span,
+.product-card span[class*="Bestseller"] {
+    animation: none;
+}
+
+@keyframes badgePulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(35, 160, 229, 0.4); }
+    50% { box-shadow: 0 0 0 6px rgba(35, 160, 229, 0); }
+}
+
+/* --- Pagination --- */
+.catalog-pagination .page-link {
+    transition: all 0.25s ease;
+}
+
+.catalog-pagination .page-link:not(.active):hover {
+    background-color: #E1EEF5;
+    color: #23A0E5;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(35, 160, 229, 0.15);
+}
+
+.catalog-pagination .page-link.active {
+    pointer-events: none;
+}
+
+/* --- View Toggle --- */
+.view-toggle-btn {
+    transition: all 0.2s ease;
+}
+
+.view-toggle-btn.active {
+    border-color: #7BB5D3;
+    background-color: #E1EEF5;
+    color: #23A0E5;
+}
+
+.view-toggle-btn:not(.active):hover {
+    border-color: #7BB5D3;
+    background-color: #E1EEF5;
+    color: #23A0E5;
+}
+
+/* --- Quality checkbox transition --- */
+.quality-checkbox {
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+/* --- Reset Filters button --- */
+#reset-filters-btn {
+    transition: all 0.3s ease;
+}
+
+#reset-filters-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 16px rgba(35, 160, 229, 0.2);
+}
+
+/* --- Card reveal animation --- */
+.product-card {
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.product-card.catalog-visible {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* --- Responsive: Sidebar collapses on mobile --- */
+@media (max-width: 1023px) {
+    .catalog-sidebar {
+        border-bottom: 1px solid #e5e7eb;
+        padding-bottom: 32px;
+        margin-bottom: 16px;
+    }
+}
+
+@media (max-width: 639px) {
+    #active-catalog {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    #product-grid {
+        gap: 16px;
+    }
+
+    .product-card .relative.h-\[220px\] {
+        height: 180px;
+    }
+}
+
+/* ==========================================
+   Curated Portfolios Section
+   ========================================== */
+
+.portfolio-card {
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+                box-shadow 0.4s ease;
+}
+
+.portfolio-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.15);
+}
+
+/* Text content slide-up on hover */
+.portfolio-card > div:last-child {
+    transform: translateY(6px);
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.portfolio-card:hover > div:last-child {
+    transform: translateY(0);
+}
+
+/* Gradient intensifies on hover */
+.portfolio-card > div:nth-child(2) {
+    transition: opacity 0.4s ease;
+    opacity: 1;
+}
+
+.portfolio-card:hover > div:nth-child(2) {
+    opacity: 1;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.3) 50%, transparent 100%);
+}
+
+/* Scroll reveal for portfolio cards */
+.portfolio-card {
+    opacity: 0;
+    transform: translateY(24px);
+}
+
+.portfolio-card.portfolio-visible {
+    opacity: 1;
+    transform: translateY(0);
+    transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.portfolio-card.portfolio-visible:hover {
+    transform: translateY(-6px);
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+    #curated-portfolios {
+        padding-left: 16px;
+        padding-right: 16px;
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .portfolio-card {
+        height: 260px !important;
+    }
+}
+
+/* ==========================================
+   CTA Section
+   ========================================== */
+.cta-pattern-bg {
+    background-image: url('../images/journey-icon.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: repeat;
+}
+
+/* ==========================================
+   Gallery Section
+   ========================================== */
+.gallery-slider {
+    display: flex;
+    width: max-content;
+    animation: scrollGallery 40s linear infinite;
+}
+
+.gallery-slider:hover {
+    animation-play-state: paused;
+}
+
+@keyframes scrollGallery {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}

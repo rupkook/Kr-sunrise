@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KR Sunrise - Japan & Bangladesh Connected</title>
+    <link rel="stylesheet" href="../assets/css/tailwind.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="body-wrap">
+        <!-- Header -->
+        <header id="main-header"
+            class="sticky top-0 z-[100] px-[120px] py-[32px] flex items-center justify-between transition-all duration-300">
+            <div class="logo">
+                <a href="../index.html">
+                    <img src="../assets/images/logo.png" alt="KR Sunrise">
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-btn" class="lg:hidden text-gray-600 text-2xl focus:outline-none">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden lg:flex items-center space-x-10 text-[15px] text-gray-600">
+                <a href="#" class="hover:text-[#1584B7] transition">Home</a>
+                <a href="#" class="hover:text-[#1584B7] transition">About Us</a>
+                <div class="relative group cursor-pointer flex items-center gap-1.5 hover:text-[#1584B7] transition">
+                    <span>Business</span>
+                    <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                </div>
+            </nav>
+
+            <div class="hidden lg:flex items-center space-x-5">
+                <!-- Language Toggle -->
+                <div class="flex items-center bg-white/50 backdrop-blur-md border border-gray-300/50 rounded-full p-1">
+                    <button
+                        class="px-3 py-1.5 text-xs font-semibold text-gray-600 hover:text-[#1A1A1A] transition">日本語</button>
+                    <button class="px-3 py-1.5 text-xs font-semibold bg-[#1584B7] text-white rounded-full ">EN</button>
+                </div>
+                <!-- Contact Us Button -->
+                <a href="#"
+                    class="bg-[#1584B7] hover:bg-[#0B425B] text-white text-sm font-semibold px-6 py-2.5 rounded-full transition flex items-center gap-2">
+                    Contact Us <i class="fa-solid fa-arrow-right-long"></i>
+                </a>
+            </div>
+        </header>
+
+        <!-- Contact us Banner -->
+        <main>
+            <section class="mt-2 px-[24px] mb-[60px]">
+                <div
+                    class="contact-banner-wrapper relative w-full h-[300px] md:h-[400px] lg:h-[450px] rounded-[16px] overflow-hidden shadow-[0_4px_20px_rgba(0,0,0,0.1)] flex items-center justify-center">
+
+                    <!-- Background Image (Properly filling the container) -->
+                    <img src="../assets/images/contact-banner.png" alt="Contact Us Banner"
+                        class="absolute inset-0 w-full h-full object-cover object-center z-0">
+
+                    <!-- Dark Overlay for Readability -->
+                    <div class="absolute inset-0 bg-[#000000]/70 mix-blend-multiply z-10"></div>
+
+                    <!-- Centered Banner Content -->
+                    <div class="relative z-20 text-center px-4 w-full">
+                        <h1
+                            class="text-[40px] md:text-[56px] lg:text-[72px] font-black text-white tracking-tight drop-shadow-md">
+                            Contact Us
+                        </h1>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Contact Info and Form Section -->
+            <section class="px-[24px] md:px-[60px] lg:px-[120px] py-[60px] lg:py-[100px] bg-[var(--background-color)]">
+                <div class="flex flex-col lg:flex-row gap-12 lg:gap-[100px] items-center">
+
+                    <!-- Left: Contact Info -->
+                    <div class="flex-1 flex flex-col justify-center pt-8">
+                        <div class="flex items-center gap-4 mb-6">
+                            <div class="w-10 h-[2px] bg-[#1A8DCA]"></div>
+                            <span class="text-[#1A8DCA] text-[13px] font-bold tracking-[0.15em] uppercase">Contact
+                                Us</span>
+                        </div>
+
+                        <h2
+                            class="text-5xl md:text-6xl lg:text-[4.5rem] font-black leading-[1.05] text-[#1A1A1A] tracking-tight mb-6">
+                            Ready to Start the<br>Journey?
+                        </h2>
+
+                        <p class="text-[#6B7280] text-[16px] leading-relaxed mb-10 max-w-[480px] font-medium">
+                            Whether you're a Japanese employer looking for talent or a candidate looking for a career in
+                            Japan, we are here to guide you.
+                        </p>
+
+                        <div class="flex flex-col gap-5">
+                            <div class="flex items-center gap-4">
+                                <svg class="w-5 h-5 text-[#1A8DCA]" fill="none" stroke="currentColor" stroke-width="2"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                                    </path>
+                                </svg>
+                                <span class="text-[#1A1A1A] font-bold text-[15px]">+880 1234-567890 (Dhaka
+                                    Office)</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <svg class="w-5 h-5 text-[#1A8DCA]" fill="none" stroke="currentColor" stroke-width="2"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z">
+                                    </path>
+                                </svg>
+                                <span class="text-[#1A1A1A] font-bold text-[15px]">hr@krsunrise-intl.com</span>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <svg class="w-5 h-5 text-[#1A8DCA]" fill="none" stroke="currentColor" stroke-width="2"
+                                    viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.242-4.243a8 8 0 1111.314 0z">
+                                    </path>
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                </svg>
+                                <span class="text-[#1A1A1A] font-bold text-[15px]">Banani, Dhaka / Ginza, Tokyo</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Form Card -->
+                    <div
+                        class="flex-1 max-w-[500px] w-full mx-auto lg:mx-0 bg-[#E5EAEE] rounded-[16px] p-8 lg:p-10 shadow-sm border border-white/50">
+
+                        <!-- Tabs -->
+                        <div class="flex border-b border-[#D1D5DB] mb-8">
+                            <button
+                                class="flex-1 pb-4 text-center text-[#1A8DCA] font-black text-[16px] tracking-wide border-b-[3px] border-[#1A8DCA] uppercase">
+                                For Employers
+                            </button>
+                            <button
+                                class="flex-1 pb-4 text-center text-[#1A1A1A] font-black text-[16px] tracking-wide uppercase hover:text-[#1A8DCA] transition-colors border-b-[3px] border-transparent">
+                                For Candidates
+                            </button>
+                        </div>
+
+                        <!-- Form -->
+                        <form class="flex flex-col gap-6">
+                            <div class="flex flex-col gap-2">
+                                <label class="text-[#4B5563] text-[12px] font-bold tracking-wide uppercase">Full
+                                    Name</label>
+                                <input type="text" placeholder="John Doe"
+                                    class="w-full bg-[#F4F6F8] border border-[#D1D5DB] text-gray-700 text-[14px] rounded-md px-4 py-3.5 focus:outline-none focus:border-[#1A8DCA] transition-colors">
+                            </div>
+
+                            <div class="flex flex-col gap-2">
+                                <label class="text-[#4B5563] text-[12px] font-bold tracking-wide uppercase">Email
+                                    Address</label>
+                                <input type="email" placeholder="john@example.com"
+                                    class="w-full bg-[#F4F6F8] border border-[#D1D5DB] text-gray-700 text-[14px] rounded-md px-4 py-3.5 focus:outline-none focus:border-[#1A8DCA] transition-colors">
+                            </div>
+
+                            <div class="flex flex-col gap-2">
+                                <label class="text-[#4B5563] text-[12px] font-bold tracking-wide uppercase">Company
+                                    Name</label>
+                                <input type="text" placeholder="John Doe"
+                                    class="w-full bg-[#F4F6F8] border border-[#D1D5DB] text-gray-700 text-[14px] rounded-md px-4 py-3.5 focus:outline-none focus:border-[#1A8DCA] transition-colors">
+                            </div>
+
+                            <div class="flex flex-col gap-2">
+                                <label
+                                    class="text-[#4B5563] text-[12px] font-bold tracking-wide uppercase">Message</label>
+                                <textarea placeholder="How can we help you?" rows="3"
+                                    class="w-full bg-[#F4F6F8] border border-[#D1D5DB] text-gray-700 text-[14px] rounded-md px-4 py-3.5 focus:outline-none focus:border-[#1A8DCA] transition-colors resize-none"></textarea>
+                            </div>
+
+                            <button type="submit"
+                                class="mt-2 w-full bg-[#1A8DCA] hover:bg-[#0B425B] text-white font-medium text-[15px] py-4 rounded-full transition-colors shadow-sm">
+                                Send inquiry
+                            </button>
+                        </form>
+
+                    </div>
+                </div>
+            </section>
+            <!-- Map Section -->
+            <section id="map" class="px-[24px] pb-[60px] lg:pb-[100px] bg-[var(--background-color)]">
+                <div
+                    class="w-full h-[350px] md:h-[450px] lg:h-[500px] rounded-[24px] overflow-hidden border border-[#D1D5DB] shadow-[0_8px_30px_rgb(0,0,0,0.08)] bg-white relative">
+                    <iframe
+                        src="https://maps.google.com/maps?q=Santana,%20S%C3%A3o%20Paulo,%20Brazil&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                        class="absolute inset-0 w-full h-full border-0" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </section>
+        </main>
+
+
+        <!-- ===================== FOOTER ===================== -->
+        <footer id="site-footer" class="px-[24px] pb-[24px]">
+            <div class="footer-section text-white bg-[#0E1B2C] rounded-[16px] px-[96px] pt-[80px] pb-[46px]">
+
+                <!-- Newsletter Bar -->
+                <div class=" flex flex-col md:flex-row items-center justify-between pb-10 border-b border-white/10
+                gap-6">
+                    <h3 class="text-[32px] font-black uppercase text-white tracking-wide">
+                        SUBSCRIBE OUR NEWSLETTER
+                    </h3>
+                    <div class="flex items-end gap-4">
+                        <input type="email" placeholder="Enater Your Email"
+                            class="bg-transparent text-[13px] text-white/80 placeholder-white/80 outline-none w-[200px] lg:w-[260px] border-b border-white/20 pb-2" />
+                        <button
+                            class="bg-transparent border border-white/30 hover:bg-white/10 text-white/90 text-[13px] font-medium px-6 py-2 rounded-full flex items-center gap-2 transition-all">
+                            Sent
+                            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="1.5"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Main Footer Body -->
+                <div class="flex flex-col lg:flex-row items-center lg:items-start justify-between py-[48px] gap-12">
+
+                    <!-- Left: Logo -->
+                    <div class=" footer-logo flex-shrink-0">
+                        <img src="../assets/images/logo-2.png" alt="KR Sunrise International"
+                            class="w-[262px] h-[180px]">
+                    </div>
+
+                    <!-- Right: Business Links -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-16 gap-y-6 w-full lg:w-auto">
+                        <!-- Column 1 -->
+                        <div class="flex flex-col gap-5 w-[260px]">
+                            <a href="#"
+                                class="flex items-center justify-between w-full group text-[24px] font-black text-[#6b7c8a] hover:text-white transition-colors">
+                                <span>Main Portal</span>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17 7L6 18" stroke="white" stroke-opacity="0.5" stroke-width="1.5"
+                                        stroke-linecap="round" />
+                                    <path
+                                        d="M11 6.13151C11 6.13151 16.6335 5.65662 17.4885 6.51153C18.3434 7.36645 17.8684 13 17.8684 13"
+                                        stroke="white" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+
+                            </a>
+                            <a href="#"
+                                class="flex items-center justify-between w-full group text-[24px] font-black text-[#6b7c8a] hover:text-white transition-colors">
+                                <span>Import / Export</span>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17 7L6 18" stroke="white" stroke-opacity="0.5" stroke-width="1.5"
+                                        stroke-linecap="round" />
+                                    <path
+                                        d="M11 6.13151C11 6.13151 16.6335 5.65662 17.4885 6.51153C18.3434 7.36645 17.8684 13 17.8684 13"
+                                        stroke="white" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+
+                            </a>
+                            <a href="#"
+                                class="flex items-center justify-between w-full group text-[24px] font-black text-[#6b7c8a] hover:text-white transition-colors">
+                                <span>HR / Education</span>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17 7L6 18" stroke="white" stroke-opacity="0.5" stroke-width="1.5"
+                                        stroke-linecap="round" />
+                                    <path
+                                        d="M11 6.13151C11 6.13151 16.6335 5.65662 17.4885 6.51153C18.3434 7.36645 17.8684 13 17.8684 13"
+                                        stroke="white" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+
+                            </a>
+                        </div>
+
+                        <!-- Column 2 -->
+                        <div class="flex flex-col gap-5 w-[260px]">
+                            <a href="#"
+                                class="flex items-center justify-between w-full group text-[24px] font-black text-[#6b7c8a] hover:text-white transition-colors">
+                                <span>Apparel OEM/ODM</span>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17 7L6 18" stroke="white" stroke-opacity="0.5" stroke-width="1.5"
+                                        stroke-linecap="round" />
+                                    <path
+                                        d="M11 6.13151C11 6.13151 16.6335 5.65662 17.4885 6.51153C18.3434 7.36645 17.8684 13 17.8684 13"
+                                        stroke="white" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+
+                            </a>
+                            <a href="#"
+                                class="flex items-center justify-between w-full group text-[24px] font-black text-[#6b7c8a] hover:text-white transition-colors">
+                                <span>Product Catalog</span>
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M17 7L6 18" stroke="white" stroke-opacity="0.5" stroke-width="1.5"
+                                        stroke-linecap="round" />
+                                    <path
+                                        d="M11 6.13151C11 6.13151 16.6335 5.65662 17.4885 6.51153C18.3434 7.36645 17.8684 13 17.8684 13"
+                                        stroke="white" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Middle: Sub Nav & Socials -->
+                <div
+                    class="flex flex-col sm:flex-row items-center justify-between pb-[48px] border-b border-white/10 gap-6">
+                    <div class="flex items-center gap-8">
+                        <a href="#" class="text-[16px] text-white font-medium transition-colors">Home</a>
+                        <a href="#" class="text-[16px] text-white font-medium transition-colors">About Us</a>
+                        <a href="#" class="text-[16px] text-white font-medium transition-colors">Products</a>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <a href="#"
+                            class="w-[48px] h-[48px] rounded-full border border-white/20 bg-white/5 flex items-center justify-center hover:bg-[#1584B7] hover:border-[#1584B7] transition-all group">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M5.55869 10.2083C4.47617 10.2083 4.25024 10.4146 4.25024 11.4028V13.1944C4.25024 14.1826 4.47617 14.3889 5.55869 14.3889L8.17557 14.3889L8.17557 21.5556C8.17557 22.5438 8.40149 22.75 9.48401 22.75L12.1009 22.75C13.1834 22.75 13.4093 22.5438 13.4093 21.5556L13.4093 14.3889L16.3477 14.3889C17.1687 14.3889 17.3803 14.2432 17.6058 13.5226L18.1666 11.7309C18.5529 10.4965 18.3148 10.2083 16.9085 10.2083L13.4093 10.2083V7.22222C13.4093 6.56255 13.9951 6.02778 14.7178 6.02778L18.4418 6.02778C19.5243 6.02778 19.7502 5.82154 19.7502 4.83333V2.44444C19.7502 1.45624 19.5243 1.25 18.4418 1.25L14.7178 1.25C11.1046 1.25 8.17557 3.92386 8.17557 7.22222V10.2083L5.55869 10.2083Z"
+                                    fill="white" />
+                            </svg>
+
+                        </a>
+                        <a href="#"
+                            class="w-[48px] h-[48px] rounded-full border border-white/20 bg-white/5 flex items-center justify-center hover:bg-[#1584B7] hover:border-[#1584B7] transition-all group">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12.0576 22.25C14.2479 22.25 15.9683 22.2499 17.3115 22.0693C18.6882 21.8842 19.7805 21.4969 20.6387 20.6387C21.4969 19.7805 21.8842 18.6882 22.0693 17.3115C22.2499 15.9683 22.25 14.2479 22.25 12.0576V11.9424C22.25 9.75214 22.2499 8.03173 22.0693 6.68848C21.8842 5.31182 21.4969 4.21953 20.6387 3.36133C19.7805 2.50313 18.6882 2.11575 17.3115 1.93066C15.9683 1.75012 14.2479 1.74999 12.0576 1.75H11.9424C9.75214 1.74999 8.03173 1.75012 6.68848 1.93066C5.31182 2.11575 4.21953 2.50313 3.36133 3.36133C2.50313 4.21953 2.11575 5.31182 1.93066 6.68848C1.75012 8.03174 1.74999 9.75212 1.75 11.9424V12.0576C1.74999 14.2479 1.75012 15.9683 1.93066 17.3115C2.11575 18.6882 2.50313 19.7805 3.36133 20.6387C4.21953 21.4969 5.31182 21.8842 6.68848 22.0693C8.03174 22.2499 9.75212 22.25 11.9424 22.25H12.0576ZM7.00098 8.25C6.31062 8.25 5.75098 7.69036 5.75098 7C5.75098 6.30964 6.31062 5.75 7.00098 5.75H7.00977C7.70003 5.7501 8.25977 6.30971 8.25977 7C8.25977 7.69029 7.70003 8.2499 7.00977 8.25H7.00098ZM17.002 18C16.4498 17.9999 16.002 17.5522 16.002 17L16.002 13C16.002 11.8955 15.1064 11.0001 14.002 11C12.8975 11.0001 12.002 11.8955 12.002 13L12.002 17C12.002 17.5522 11.5541 17.9999 11.002 18C10.4498 17.9999 10.002 17.5522 10.002 17L10.002 10C10.002 9.44778 10.4498 9.0001 11.002 9C11.4072 9.00008 11.7561 9.24134 11.9131 9.58789C12.5209 9.21507 13.2366 9.00004 14.002 9C16.211 9.0001 18.002 10.7909 18.002 13V17C18.002 17.5522 17.5541 17.9999 17.002 18ZM7.00195 18C6.44976 17.9999 6.00195 17.5522 6.00195 17L6.00195 10.5C6.00195 9.94778 6.44976 9.5001 7.00195 9.5C7.55415 9.5001 8.00195 9.94778 8.00195 10.5L8.00195 17C8.00195 17.5522 7.55415 17.9999 7.00195 18Z"
+                                    fill="white" />
+                            </svg>
+
+                        </a>
+                        <a href="#"
+                            class="w-[48px] h-[48px] rounded-full border border-white/20 bg-white/5 flex items-center justify-center hover:bg-[#1584B7] hover:border-[#1584B7] transition-all group">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path
+                                    d="M12.0577 1.75C14.248 1.74999 15.9684 1.75012 17.3116 1.93066C18.6883 2.11575 19.7806 2.50313 20.6388 3.36133C21.497 4.21953 21.8844 5.31182 22.0695 6.68848C22.25 8.03174 22.2501 9.75212 22.2501 11.9424V12.0576C22.2501 14.2479 22.25 15.9683 22.0695 17.3115C21.8844 18.6882 21.497 19.7805 20.6388 20.6387C19.7806 21.4969 18.6883 21.8842 17.3116 22.0693C15.9684 22.2499 14.248 22.25 12.0577 22.25H11.9425C9.75225 22.25 8.03186 22.2499 6.6886 22.0693C5.31194 21.8842 4.21965 21.4969 3.36145 20.6387C2.50325 19.7805 2.11587 18.6882 1.93079 17.3115C1.75024 15.9683 1.75011 14.2479 1.75012 12.0576V11.9424C1.75011 9.75212 1.75024 8.03174 1.93079 6.68848C2.11587 5.31182 2.50325 4.21953 3.36145 3.36133C4.21965 2.50313 5.31194 2.11575 6.6886 1.93066C8.03186 1.75012 9.75225 1.74999 11.9425 1.75H12.0577ZM7.00012 6.25C6.71855 6.25 6.46041 6.40755 6.33215 6.6582C6.20393 6.90897 6.22682 7.21113 6.39172 7.43945L10.212 12.7275L6.46985 16.4697C6.17696 16.7626 6.17696 17.2374 6.46985 17.5303C6.76274 17.8232 7.2375 17.8232 7.5304 17.5303L11.1017 13.96L13.6144 17.4395C13.7554 17.6345 13.982 17.75 14.2228 17.75H17.0001C17.2817 17.75 17.5398 17.5924 17.6681 17.3418C17.7963 17.091 17.7734 16.7889 17.6085 16.5605L13.7882 11.2725L17.5304 7.53027C17.8233 7.23738 17.8233 6.76262 17.5304 6.46973C17.2375 6.17683 16.7627 6.17683 16.4698 6.46973L12.8986 10.04L10.3859 6.56055C10.2449 6.36546 10.0182 6.25 9.77747 6.25H7.00012Z"
+                                    fill="white" />
+                            </svg>
+
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Copyright -->
+                <div class="pt-8 text-center">
+                    <p class="text-[16px] text-white font-medium">
+                        © 2026 KRC Japan Co., Ltd. All rights reserved.
+                    </p>
+                </div>
+
+            </div>
+        </footer>
+        <!-- =================== END FOOTER =================== -->
+    </div>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu-overlay"
+        class="fixed inset-0 bg-[#282B36]/80 z-[101] hidden opacity-0 transition-opacity duration-300"></div>
+
+    <!-- Mobile Menu Sidebar -->
+    <div id="mobile-menu"
+        class="fixed top-0 right-0 h-full w-[320px] bg-white z-[102] translate-x-full transition-transform duration-300 flex flex-col shadow-[-4px_0_24px_rgba(0,0,0,0.15)]">
+        <!-- Top: Menu Header -->
+        <div class="px-6 py-6 flex items-center justify-between border-b border-gray-100">
+            <span class="text-[22px] font-black text-[#1F2937]">Menu</span>
+            <button id="close-mobile-menu"
+                class="text-gray-600 text-2xl focus:outline-none hover:text-[#1584B7] transition-colors">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Middle: Content -->
+        <div class="flex-1 overflow-y-auto px-6 py-8 flex flex-col gap-6">
+            <!-- Search -->
+            <div class="relative w-full">
+                <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-[#9CA3AF]"></i>
+                <input type="text" placeholder="Search..."
+                    class="w-full bg-[#F4F6F8] text-[15px] text-gray-700 rounded-md py-3.5 pl-12 pr-4 focus:outline-none placeholder-[#9CA3AF] font-medium">
+            </div>
+
+            <!-- Location -->
+            <div class="relative w-full">
+                <i class="fa-solid fa-location-dot absolute left-4 top-1/2 -translate-y-1/2 text-[#9CA3AF]"></i>
+                <select
+                    class="w-full bg-[#F4F6F8] text-[15px] text-[#9CA3AF] rounded-md py-3.5 pl-12 pr-10 focus:outline-none appearance-none cursor-pointer font-medium">
+                    <option value="">Select Location</option>
+                    <option value="dhaka">Dhaka, Bangladesh</option>
+                    <option value="tokyo">Tokyo, Japan</option>
+                </select>
+                <i
+                    class="fa-solid fa-chevron-down absolute right-4 top-1/2 -translate-y-1/2 text-[#9CA3AF] text-sm pointer-events-none"></i>
+            </div>
+
+            <!-- Links list -->
+            <div class="flex flex-col mt-4">
+                <h4 class="text-[13px] font-bold text-[#9CA3AF] tracking-widest uppercase mb-4">MENU</h4>
+                <a href="#"
+                    class="text-[16px] text-[#4B5563] font-medium py-3.5 hover:text-[#1584B7] transition">Home</a>
+                <a href="#" class="text-[16px] text-[#4B5563] font-medium py-3.5 hover:text-[#1584B7] transition">About
+                    Us</a>
+                <a href="#"
+                    class="flex items-center justify-between text-[16px] text-[#4B5563] font-medium py-3.5 hover:text-[#1584B7] transition">
+                    <span>Business</span>
+                    <i class="fa-solid fa-chevron-down text-[12px]"></i>
+                </a>
+                <a href="#"
+                    class="text-[16px] text-[#4B5563] font-medium py-3.5 hover:text-[#1584B7] transition">Contact Us</a>
+            </div>
+
+            <!-- Language -->
+            <div
+                class="mt-2 flex items-center justify-center bg-gray-50 border border-gray-200 rounded-full p-1.5 w-fit">
+                <button
+                    class="px-5 py-2 text-sm font-semibold text-gray-600 hover:text-[#1A1A1A] transition rounded-full">日本語</button>
+                <button
+                    class="px-5 py-2 text-sm font-semibold bg-[#1584B7] text-white rounded-full shadow-sm">EN</button>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="px-6 py-6 border-t border-gray-100 text-center">
+            <p class="text-[13px] text-[#9CA3AF] font-medium leading-tight">
+                © 2026 KR Sunrise.<br>All rights reserved.
+            </p>
+        </div>
+    </div>
+
+    <!-- jQuery -->
+    <script src="../assets/js/jquery-3.7.1.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+</body>
+
+</html>
